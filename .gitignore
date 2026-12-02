@@ -1,0 +1,11 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime logs
+router.log
+
+# Windows OS metadata
+Thumbs.db
+Desktop.ini
